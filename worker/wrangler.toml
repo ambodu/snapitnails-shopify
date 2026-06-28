@@ -1,0 +1,16 @@
+name = "snapitnails-1688"
+main = "src/index.ts"
+compatibility_date = "2025-06-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "snapitnails-db"
+database_id = "snapitnails-db"
+
+[[r2_buckets]]
+binding = "IMAGES"
+bucket_name = "snapitnails-images"
+
+[vars]
+SHOPIFY_SHOP = "9zhghv-0t.myshopify.com"
+FEISHU_WEBHOOK = ""
